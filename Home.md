@@ -1,0 +1,3 @@
+Welcome to the coding_questions wiki!
+
+I am trying to answer hackerrank questions for my own benefit - but slowly developing a system for explaining why certain methodologies work and certain don't. I want to leave comments to explain the choices I am making, and the pitfalls I run into along the way. I try to showcase multiple solutions to illustrate my thinking along the way. In the cases I can't solve them, I'll leave those solutions unfinished with a note explaining the issue I'm having.
